@@ -1,0 +1,13 @@
+[
+  {
+    "slug": "post1",
+    "title": "Building My Portfolio",
+    "date": "2025-10-04",
+    "tags": [
+      "react",
+      "portfolio",
+      "frontend"
+    ],
+    "file": "https://<your-username>.github.io/blog-content/post1/index.html"
+  }
+]
