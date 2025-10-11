@@ -9,7 +9,7 @@ import { JSDOM } from 'jsdom';
 
 const contentDir = './';
 const indexFile = 'blogIndex.json';
-const baseURL = 'https://<your-username>.github.io/blog-content'; // 👈 replace <your-username>
+const baseURL = 'https://Harshan-2003.github.io/Blog-Pages'; 
 
 function getSubdirectories(srcPath) {
   return fs.readdirSync(srcPath).filter(file =>
